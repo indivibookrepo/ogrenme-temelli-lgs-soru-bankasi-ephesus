@@ -1,0 +1,1 @@
+# ogrenme-temelli-lgs-soru-bankasi-ephesus
